@@ -369,8 +369,44 @@ This token limit protection pattern can be applied to many other scenarios:
 
 ## Contributing
 
+We welcome contributions! Please read our contribution guidelines before getting started.
+
+### Quick Start
+
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+3. Make your changes and **add tests**
+4. Commit your changes (`git commit -m 'feat: add amazing feature'`)
+5. Push to the branch (`git push origin feature/amazing-feature`)
+6. Open a Pull Request
+
+### Documentation for Contributors
+
+📚 **Required Reading:**
+- **[CONTRIBUTING.md](./CONTRIBUTING.md)** - Contribution workflow, code style, PR process
+- **[TESTING_GUIDELINES.md](./TESTING_GUIDELINES.md)** - Testing standards, patterns, and best practices
+- **[tests/TEST_CHECKLIST.md](./tests/TEST_CHECKLIST.md)** - Quick reference for writing tests
+- **[tests/README.md](./tests/README.md)** - How to run and write tests
+
+### Testing Requirements
+
+⚠️ **All code changes must include tests**
+
+We have comprehensive testing infrastructure with 52+ tests:
+- **Unit Tests** - Pure functions, utilities
+- **Integration Tests** - Tools, agents, workflows
+- **Coverage Goal** - > 80% overall, > 90% for critical paths
+
+Run tests:
+```bash
+npm test                # Run all tests
+npm run test:watch      # Watch mode for development
+npm run test:coverage   # Generate coverage report
+```
+
+### Need Help?
+
+- Open a GitHub Discussion for questions
+- Check existing tests for examples
+- Read the testing guidelines for standards
+- Request code review early and often
